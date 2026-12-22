@@ -1,0 +1,5 @@
+name: phaser_core
+title: Set Up and Debug a Phaser Game Core
+description: Build and debug Phaser 4.3 games (keeping pinned Phaser 3.90 projects on their version): game config, scene lifecycle, loader, scene transitions, registry data, HUD scenes and Phaser 3 to 4 migration traps.
+category: Work and knowledge
+include_in_prompt: false

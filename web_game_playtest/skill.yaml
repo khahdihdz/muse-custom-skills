@@ -1,0 +1,5 @@
+name: web_game_playtest
+title: Playtest a Browser Game With Real Inputs and Screenshots
+description: Prove a browser game works by driving real keys, clicks, taps and drags in the running build, asserting before/after state, inspecting screenshots at phone and desktop widths, and reading console and network errors.
+category: Work and knowledge
+include_in_prompt: false

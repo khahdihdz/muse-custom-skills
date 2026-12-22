@@ -1,0 +1,5 @@
+name: game_visuals
+title: Game Visuals and Lighting Direction
+description: Turn plain-language requests about a game's look — rainy, sparkly, cinematic, wet reflections, plastic-looking surfaces — into lighting, material, particle and rendering choices verified in the real build on the target device.
+category: Work and knowledge
+include_in_prompt: false

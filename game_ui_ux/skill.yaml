@@ -1,0 +1,5 @@
+name: game_ui_ux
+title: Game UI and UX
+description: Design a game's HUD and menu flow with anchors, one scaling policy, safe areas, gamepad focus, screen stacks and event-driven updates, fixing UI that clips, overlaps or strands players across resolutions and devices.
+category: Work and knowledge
+include_in_prompt: false

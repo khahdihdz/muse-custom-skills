@@ -1,0 +1,5 @@
+name: dialogue_systems
+title: Dialogue Systems
+description: Implement branching dialogue with Ink, Yarn Spinner or a JSON graph, including choices, conditions, variables and localization line IDs. Use for conversation trees, .ink or .yarn files, bark triggers, or dialogue dead ends.
+category: Work and knowledge
+include_in_prompt: false

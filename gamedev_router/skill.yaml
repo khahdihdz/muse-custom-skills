@@ -1,0 +1,5 @@
+name: gamedev_router
+title: Route a Game Development Task to the Right Skill
+description: Detect the engine and intent behind any game development request (make a game, fix a jump, HUD, save system, playtest) and route it to the right installed gamedev skill, reading uninstalled upstream skills on demand from the pinned commit.
+category: Work and knowledge
+include_in_prompt: false

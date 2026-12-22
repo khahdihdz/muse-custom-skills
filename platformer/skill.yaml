@@ -1,0 +1,5 @@
+name: platformer
+title: Platformer Movement and Level Reach
+description: Design and tune 2D platformer jumping — coyote time, jump buffering, variable height, wall jumps, gap and checkpoint sizing — and verify jump feel with tick-level edge-case tests.
+category: Work and knowledge
+include_in_prompt: false

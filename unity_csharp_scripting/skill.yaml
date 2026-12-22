@@ -1,0 +1,5 @@
+name: unity_csharp_scripting
+title: Unity C# Gameplay Scripting
+description: Write and fix Unity 6.7/6.3 LTS C# MonoBehaviour scripts — lifecycle, serialized fields, .meta/GUID discipline, coroutines and Awaitable, GC spikes — and prove them with batch compile and EditMode/PlayMode tests.
+category: Work and knowledge
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: visual_novel
+title: Visual Novel
+description: Build visual novels and choice-driven stories in Ren'Py or any engine, covering routes, endings, save-anywhere, backlog, skip-read-only and typewriter text. Use for a VN or dating sim, loads at the wrong line, skip running through unread text, or an unreachable ending.
+category: Work and knowledge
+include_in_prompt: false

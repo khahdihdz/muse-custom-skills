@@ -1,0 +1,5 @@
+name: rpg
+title: RPG Progression, Combat Numbers and Loot
+description: Design RPG stats with a modifier stack, XP curves from minutes-per-level targets, damage formulas, equipment rarity and affixes, and quests, verified by a per-level balance table.
+category: Work and knowledge
+include_in_prompt: false

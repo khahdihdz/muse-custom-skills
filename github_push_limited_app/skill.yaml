@@ -1,0 +1,23 @@
+name: github_push_limited_app
+title: Push Code to GitHub Under the Limited GitHub App
+description: Push local code to the user's GitHub repositories when the GitHub App blocks repo creation, workflow files, bulk pushes and large or binary files, using the snapshot push for text files and browser upload for the rest.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-10af9132-1140-53b4-564b-5a2112ba06ba
+  - message:assistant-msg-561afa57-0d32-b159-f143-264597f711e8
+  - message:assistant-msg-c3eb3e4a-b933-3305-2abf-3e6dbe575b85
+  - message:assistant-msg-de07fc8e-75d3-1e03-8937-6878fc24cd0c
+  - message:assistant-msg-fff3cdc1-9744-3c33-cdb5-4aab9950843a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, pushes to the user's GitHub repositories complete without a repeated 403 retry or an approval stall, and workflow files and binary files reach GitHub through browser upload on the first attempt.
+    window_days: 30
+  needs_review: false
+  rationale: The same 403 Resource not accessible by integration blocked repo creation, bulk pushes and workflow file pushes across tgcode, NRSuite-firmware, NRSuite-Android and j2me-emulator, leaving tgcode at 32 of 33 files with only .github/workflows/deploy.yml missing. Per file API batches stalled after about 21 to 26 files and chat messages saying allow all did not approve the cards, while browser upload succeeded. A 156853 byte file failed with Argument list too long and a double Base64 send put Base64 text on GitHub instead of real content. The GitHub connector doc covers the snapshot push but not the workflow permission gap, the binary and size routes, the double encoding trap or the approval behaviour, so a new skill carries those lessons. Evidence handles message:assistant-msg-10af9132-1140-53b4-564b-5a2112ba06ba, message:assistant-msg-561afa57-0d32-b159-f143-264597f711e8, message:assistant-msg-c3eb3e4a-b933-3305-2abf-3e6dbe575b85, message:assistant-msg-de07fc8e-75d3-1e03-8937-6878fc24cd0c and message:assistant-msg-fff3cdc1-9744-3c33-cdb5-4aab9950843a.
+  review_after: 2026-12-27T09:23:19.396076+00:00
+  reviewed_at: 2026-11-27T09:23:19.396076+00:00
+  run_id: sirun_78d52aa40a8e411fa01158d32f908b4e

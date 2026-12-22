@@ -1,0 +1,5 @@
+name: find_skills
+title: Find and Vet Agent Skills Before Installing
+description: Discover an installable agent skill for a capability, vet its source, license, permissions and cost, and adapt it into Muse custom skills when the user approves.
+category: Work and knowledge
+include_in_prompt: false

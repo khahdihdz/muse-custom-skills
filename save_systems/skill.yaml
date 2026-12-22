@@ -1,0 +1,5 @@
+name: save_systems
+title: Save Systems
+description: Design crash-safe game save/load with plain-data snapshots, atomic writes, slots, autosave and versioned migration of old saves. Use for save/load or a continue button, or saves that corrupt after a crash or break after a patch.
+category: Work and knowledge
+include_in_prompt: false

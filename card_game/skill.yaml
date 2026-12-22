@@ -1,0 +1,5 @@
+name: card_game
+title: Card Game and Deckbuilder Rules Engine
+description: Design card games and deckbuilders — zones with a one-zone invariant, one effect interpreter, trigger stack or queue, seeded Fisher-Yates shuffles, power budgets and reward loops — verified by bot and shuffle tests.
+category: Work and knowledge
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: unreal_cpp_gameplay
+title: Unreal Engine C++ Gameplay
+description: Write Unreal Engine 5.9 C++ gameplay code — UCLASS/UPROPERTY reflection, Gameplay Framework placement, GC-safe TObjectPtr members, Build.cs dependencies — and verify with command-line builds and headless automation tests.
+category: Work and knowledge
+include_in_prompt: false

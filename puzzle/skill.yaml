@@ -1,0 +1,5 @@
+name: puzzle
+title: Grid and Logic Puzzle Design
+description: Design match-3, Sokoban, sliding, merge and unique-solution logic puzzles with a pure board model, exact undo including RNG state, and solver-checked solvable levels ordered by measured difficulty.
+category: Work and knowledge
+include_in_prompt: false

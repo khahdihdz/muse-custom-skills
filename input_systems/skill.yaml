@@ -1,0 +1,5 @@
+name: input_systems
+title: Input Systems and Rebinding
+description: Build engine-neutral input architecture with named actions, radial stick deadzones, buffered presses, device-aware prompts and rebinding with conflict checks, fixing drifting sticks, layout-wrong WASD and dropped presses.
+category: Work and knowledge
+include_in_prompt: false

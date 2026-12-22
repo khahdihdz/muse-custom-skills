@@ -1,0 +1,23 @@
+name: surface_limits_costs_actions
+title: Surface Limits, Costs and Actions Before the User Commits
+description: Show every cap, cost, prerequisite and working action for an interactive build or game feature before the user tries to use it.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:7c16d3e2-3a1c-40ab-83b4-088f4221d899
+  - message:14ca898b-ab3b-4a1a-a286-47724f3c6f8b
+  - message:80836afc-b9e7-412f-9106-4694c1e0d6d9
+  - message:77f35977-345a-48fa-8fa1-d7ff805ba477
+  - message:assistant-msg-19e55a5d-0b82-7841-c717-74ff8af696ee
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, interactive build deliveries name caps, costs and prerequisites before the user commits, and user-reported silent-limit or hidden-cost failures fall compared with the four reports in the 2026-11-27 to 2026-11-28 window.
+    window_days: 30
+  rationale: 'The same silent-limit pattern recurred four times in the OC Simulator window, each time reported by the user before it was fixed: a Vcore slider silently stopped at the H510M 1.30V board cap (message:7c16d3e2-3a1c-40ab-83b4-088f4221d899), a Vcore step change gave no feedback at the field (message:14ca898b-ab3b-4a1a-a286-47724f3c6f8b), a service job hid its upfront part cost of about 6,100,000 VND against 2,000,000 VND starting money (message:80836afc-b9e7-412f-9106-4694c1e0d6d9), and a repaste job existed by name with no action to perform it (message:77f35977-345a-48fa-8fa1-d7ff805ba477). A skill search found no skill covering surfacing caps, costs, prerequisites and missing actions before commit, and the existing verify_web_artifact_builds skill covers live browser checking rather than this pre-delivery design check, so a new distinct skill is the fix rather than an update to it. The other patterns in the window were not proposed: the tvdl retry and filename-cap fixes were already applied in tvdl 1.3.6 and 1.3.7 after a correct discriminating test, the J2ME CI failures were each diagnosed from upstream source and fixed, and the Maven Central 429 failures were transient and resolved by re-running failed jobs with no persistent mitigation adopted in the evidence.'
+  needs_review: false
+  review_after: 2026-12-28T09:32:33.121667+00:00
+  reviewed_at: 2026-11-28T09:32:33.121667+00:00
+  run_id: sirun_84a7bddb8340434a9ae8457a9d744629

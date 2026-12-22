@@ -1,0 +1,26 @@
+name: workspace_memory_cleanup
+title: Diagnose Memory Full Reports and Clean Up the Workspace
+description: Diagnose a memory full report by separating disk, RAM and quota, then clean up the workspace in exact user chosen tiers with honest reclaimable space estimates.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:45f3c4c4-6a9b-41a8-9019-a96f47725599
+  - message:assistant-msg-01a288fe-c9b2-7081-b7d6-e7add6b29993
+  - message:assistant-msg-01a288ff-7331-736b-922b-66f433337815
+  - message:02b1d9b5-b511-4f6e-b3db-7e4b68e2f529
+  - message:assistant-msg-01a28901-ada7-7337-9f3e-8264405001ad
+  - message:assistant-msg-01a28903-c1d2-7de2-a72c-1df736924bbd
+  - message:fb3e2748-0978-428b-94bb-af2b3df8cb2e
+  - message:assistant-msg-01a28910-2846-77c6-8b96-d785e9bc59c0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, each memory full report is answered with disk and RAM measured separately, cleanup tiers quote nominal and expected reclaimable space with shared block effects qualified before the user chooses, and deletion reports the actual free space change beside the nominal size deleted, so the user never chooses a tier expecting space that shared storage will not return.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-18 the user reported memory full at message:45f3c4c4-6a9b-41a8-9019-a96f47725599 and the reply at message:assistant-msg-01a288fe-c9b2-7081-b7d6-e7add6b29993 correctly separated disk from RAM before asking which surface warned. The cleanup inventory at message:assistant-msg-01a288ff-7331-736b-922b-66f433337815 then proposed tiers by nominal size, about 8.4 GB of caches and downloads plus about 19 GB of old builds, and the user chose the larger tier at message:02b1d9b5-b511-4f6e-b3db-7e4b68e2f529. The result at message:assistant-msg-01a28901-ada7-7337-9f3e-8264405001ad deleted about 28 GB nominal yet free disk rose only about 8.9 GB, because near identical builds share stored blocks, a gap the user had not been warned about before choosing. The next tier list at message:assistant-msg-01a28903-c1d2-7de2-a72c-1df736924bbd applied the lesson by labelling sizes nominal up front. The same thread then needed the RAM distinction again when the user asked why RAM was full at message:fb3e2748-0978-428b-94bb-af2b3df8cb2e, answered at message:assistant-msg-01a28910-2846-77c6-8b96-d785e9bc59c0 with available memory, swap, pressure and the shared host limit. Skill search for disk cleanup tiers, shared blocks and RAM diagnosis returned no covering skill, so this new skill carries the separation, tiered inventory, reclaimable space qualification and post deletion verification as one reusable method.
+  review_after: 2027-01-17T21:53:00+00:00
+  reviewed_at: 2026-12-18T21:53:00+00:00
+  run_id: sirun_20261219_workspace_memory_cleanup

@@ -1,0 +1,27 @@
+name: large_single_file_delivery
+title: Deliver Large Files as One Original File
+description: Deliver a large file as one unsplit file under its original name, choosing the host and its verification steps before a long upload starts.
+category: Work and knowledge
+include_in_prompt: false
+amends:
+  skill: file_hosting
+  reviewed_revision: 7deea89396e2400a9c6a2c67d2db7dad2414e94ef3dc0e8407946b47342ddfab
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-01a273e7-23e4-76e0-bf82-5157a5e211f3
+  - message:cce34402-ef78-41f2-b243-1ba718bacbb1
+  - message:1e58f8a6-7015-44a8-854d-b7a3b44bd0c7
+  - message:13311ede-141a-474c-8ca5-ba8ec9dd560b
+  - message:assistant-msg-937dcbdc-2021-e60c-7b66-68d104f27be0
+  - message:8debef89-a4ef-4eaa-99a2-3bbf13472819
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, each large file delivery keeps one unsplit file under its original name unless the user chooses parts, names the host limits and verification steps before uploading, and needs no user correction asking for one file or the original filename.
+    window_days: 30
+  needs_review: false
+  rationale: A 1.81 GB package was first delivered as three parts at message:assistant-msg-01a273e7-23e4-76e0-bf82-5157a5e211f3 and the user corrected it to one file at message:cce34402-ef78-41f2-b243-1ba718bacbb1, then chose SwissTransfer as one file at message:1e58f8a6-7015-44a8-854d-b7a3b44bd0c7 after other routes failed or needed sender verification. The same pattern repeated for a 1.64 GB file, where a whole file upload broke near 1.1 GB and split parts were proposed at message:assistant-msg-937dcbdc-2021-e60c-7b66-68d104f27be0, and the user again chose one whole file on SwissTransfer at message:8debef89-a4ef-4eaa-99a2-3bbf13472819. The user also corrected an extracted file back to its original name at message:13311ede-141a-474c-8ca5-ba8ec9dd560b. The shipped file_hosting skill covers choosing a host and checking size limits, but it has no unsplit default, no known break point warning, no sender verification preflight and no original filename rule, so this amendment adds only that correction. The repeated vyce-free-vps-watch cron failures and generic tool failures in the window carry no skill shaped cause, and the desktop versus web correction is already captured in alignment guidance, so this is the only change.
+  review_after: 2027-01-13T21:31:00+00:00
+  reviewed_at: 2026-12-14T21:31:00+00:00
+  run_id: sirun_1797283867806

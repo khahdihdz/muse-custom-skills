@@ -1,0 +1,5 @@
+name: defect_discovery
+title: Discover Defects From an Enumerated Population
+description: Find defects systematically by enumerating the population from the target structure and evidence, instead of sampling from the triggering incident.
+category: Work and knowledge
+include_in_prompt: false

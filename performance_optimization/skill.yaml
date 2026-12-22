@@ -1,0 +1,5 @@
+name: performance_optimization
+title: Performance Optimization
+description: Find and fix game frame-rate problems by measurement, separating CPU-bound from GPU-bound frames before applying draw-call, pooling or allocation fixes. Use for low FPS, stutter, first-use hitches, or requests to optimize or profile a game.
+category: Work and knowledge
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: nb3_pixel_character_craft
+title: NB3 Pixel Character Craft
+description: Create true-pixel 2D character and quadruped-pet sprite sheets (iso8, topdown4, side2, quad_iso8) with pilot gate, generation budget, auto-mirroring, native-pitch extraction, gait QC and engine import settings.
+category: Work and knowledge
+include_in_prompt: false

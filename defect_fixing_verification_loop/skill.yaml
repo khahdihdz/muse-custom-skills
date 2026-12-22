@@ -1,0 +1,5 @@
+name: defect_fixing_verification_loop
+title: Fix Defects and Verify the Frozen Candidate
+description: Prepare, fix and finally check defects in separated phases with a frozen population, material specification and pass definition fixed before any change.
+category: Work and knowledge
+include_in_prompt: false

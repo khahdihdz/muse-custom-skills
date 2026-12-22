@@ -1,0 +1,5 @@
+name: procedural_gen
+title: Procedural Generation
+description: Build seeded, deterministic procedural generators for dungeons, caves, noise terrain and loot tables, validated by connectivity checks and seed sweeps. Use for a dungeon generator, wave function collapse, Perlin terrain, or seeds that must reproduce the same map.
+category: Work and knowledge
+include_in_prompt: false

@@ -1,0 +1,33 @@
+name: android_apk_repack_verification
+title: Verify Android APK Repacks Before Delivery
+description: Verify an Android localization or repack from launch contract through final-package QA, markup render path and added dialog control rendering checks, observable diagnostics and a staged device test before delivery.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:a584859a-0bf3-4868-9ba5-4175b0ba7b0e
+  - message:assistant-msg-34130993-7f4f-59e7-2a66-2e0e61896897
+  - message:1afb9e1c-9c86-45cb-9505-b806dd58e3aa
+  - message:assistant-msg-5df24fa8-374e-4714-582c-e518839be85c
+  - message:095bf980-910d-416d-acca-58fdc14d4e5f
+  - message:53896c79-83d5-45ff-b5ae-286e73e0b439
+  - message:assistant-msg-48c892b4-373c-6b89-cf31-c98404615a28
+  - message:55f99a94-da6c-45c6-8dad-cbd84fdc642b
+  - message:assistant-msg-6f76cc9e-7dd3-c100-6cd7-3b4138721325
+  - message:0e70385d-8411-4d66-b29a-7e8a3a8dafb3
+  - message:assistant-msg-a78059e4-8d77-8357-fcb4-7e21639cba0b
+  - message:2c0c0a5d-dabf-4bef-9ffd-b0cfa53ba95d
+  - message:assistant-msg-01a2830d-1fe3-7140-89eb-5da6b68d6710
+  - message:f3b69808-c51b-491d-9854-dcf4026828d4
+  - message:assistant-msg-c9c0f0a8-2a18-0b6e-754e-17ad94974e2b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, each Android localization or repack delivery includes a launch contract check, final signed package QA with exact counts including a per markup type scan converted to the form the i18n renderer handles and one rendered screen per markup type, distinct loaded and attached diagnostics with a retrievable log when added code is present, proof that each added dialog construction renders every declared control with a listener and that floating controls sit clear of host bars and icons, and a staged device checklist before delivery, so the user finds no raw markup, invisible or obscured interface, silent initialization failure or crash without a retrievable log after delivery.
+    window_days: 30
+  needs_review: false
+  rationale: Android repack work repeatedly passed static checks and then failed on the user's phone for reasons a pre-delivery contract check would have exposed. Bills Must Be Paid first showed no menu at message:a584859a-0bf3-4868-9ba5-4175b0ba7b0e because the launch path was a stub with missing manifest pieces at message:assistant-msg-34130993-7f4f-59e7-2a66-2e0e61896897, then v3 ran with a toast but no visible button at message:1afb9e1c-9c86-45cb-9505-b806dd58e3aa, diagnosed as Unity SurfaceView layering plus swallowed attach errors at message:assistant-msg-5df24fa8-374e-4714-582c-e518839be85c. Pukey Goddess Rebuild crashed when buttons were pressed in a match at message:095bf980-910d-416d-acca-58fdc14d4e5f, the user then requested a default Download/gamelog location at message:53896c79-83d5-45ff-b5ae-286e73e0b439, and v2 added pointer range and class validation plus mirrored logging at message:assistant-msg-48c892b4-373c-6b89-cf31-c98404615a28. PlantsVsZombiesRH screenshots showed text overlap despite metric checks at message:55f99a94-da6c-45c6-8dad-cbd84fdc642b, while Quark Browser v2 showed the stronger pattern of classifying strings by use and reporting kept strings with reasons at message:assistant-msg-6f76cc9e-7dd3-c100-6cd7-3b4138721325. Skill search found only RenPy localization QA, Android PKCS12 signing and Termux portability nearby, none covering Android launch contracts, final package verification, window layering, native pointer validation or staged device diagnostics. The 20 failed vyce-free-vps-watch cron runs and generic tool failures carry no skill shaped cause, and the 6 learned skills are below the consolidation threshold, so this single new skill is the only proposal. Update 2026-12-17, a SugarCube and Cordova localization passed corpus QA yet the user screenshot at message:0e70385d-8411-4d66-b29a-7e8a3a8dafb3 showed raw emphasis markup in dialogue, because the language pack kept source script markup that the i18n mechanism does not process and only specific tags are converted, as diagnosed at message:assistant-msg-a78059e4-8d77-8357-fcb4-7e21639cba0b with 54 plus 15 occurrences across 62 keys plus leftover macros and an unclosed span. Tag parity with the source could not catch it. Skill search returned this skill and the RenPy skill nearby, and the RenPy skill does not cover non RenPy render paths, so the fix adds markup render path tracing against a shipped language pack, a per token type corpus scan and conversion, and a rendered screen check per markup type to this skill. Update 2026-12-18, an added download dialog in a Flutter app repack rendered with no buttons on the user's phone at message:2c0c0a5d-dabf-4bef-9ffd-b0cfa53ba95d and the floating button was partly covered by the host search icon. The v2 fix at message:assistant-msg-01a2830d-1fe3-7140-89eb-5da6b68d6710 blamed the long URL in the dialog and only shortened the displayed text, yet the user screenshot at message:f3b69808-c51b-491d-9854-dcf4026828d4 showed still no buttons and the log held no download action. The v3 diagnosis at message:assistant-msg-c9c0f0a8-2a18-0b6e-754e-17ad94974e2b found the real cause. The dialog combined setMessage and setItems, and Android AlertDialog shows only the message in that combination, so the item list could never render regardless of text length. The fix rebuilt it as a custom view with four real buttons, verified the builder calls and listeners in bytecode, and logged dialog opening and each click. Skill search returned this skill first for added dialog rendering, so the fix adds dialog construction semantics, floating control placement clear of host chrome, and a rule to test construction before a content length hypothesis to this skill.
+  review_after: 2027-01-16T21:57:00+00:00
+  reviewed_at: 2026-12-17T21:57:00+00:00
+  run_id: sirun_a009a50b85ca475a8a03348f7b0231f5

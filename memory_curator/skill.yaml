@@ -1,0 +1,5 @@
+name: memory_curator
+title: Curate Long-Term Memory by Retrieval Scene
+description: Organize, classify and retire long-term memory by the scene in which it will be needed again, with evidence-based expiry and user confirmation before any deletion.
+category: Work and knowledge
+include_in_prompt: false

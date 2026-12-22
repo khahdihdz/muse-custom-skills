@@ -1,0 +1,5 @@
+name: game_loop
+title: Build a Playable Game and Improve It Through Playtests
+description: Turn a short game idea into a playable build, then replay, tune and polish it within an effort budget (Quick Play 3, Arcade 8 default, Overdrive 16, Insane 32, Ultra only with an explicit user limit) before handing over a tested game.
+category: Work and knowledge
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: muse_active_learning
+title: Active Learning When Work Is Blocked or Off Target
+description: Recover when a task is blocked, results do not match, or the next step would lower the standard, cost money or need more user input, by checking confirmed methods before searching outside.
+category: Work and knowledge
+include_in_prompt: false

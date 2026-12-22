@@ -1,0 +1,22 @@
+name: termux_shell_portability
+title: Build and Update Termux Shell Tools Without Stale Copies
+description: Build, install and update shell tools on Termux without stale copies, unsupported flags, symlinked storage, cached paths or Android scoped storage breaking the tool on the device.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:57b04df3-1680-402d-9230-82fbdcdaeb18
+  - message:d723efc2-2565-4926-8ea7-ba8569e7f6c0
+  - message:98352425-0436-498a-9a6a-1614de7885e8
+  - /home/hatch/workspace/custom-skills/termux_shell_portability/SKILL.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, the next Termux tool that touches app private storage or split package installs ships with per source missing, empty, readable and unreadable diagnosis, a direct to rish to wireless ADB to handoff fallback ladder proven by harmless reads, mock tests for empty and unreadable sources, and no blank source status or fake success report from the user.
+    window_days: 30
+  needs_review: false
+  rationale: Two Termux tools in this window hit the same Android privilege boundary. The apkmod phone test at message:57b04df3-1680-402d-9230-82fbdcdaeb18 showed the correct destination but no readable source, and the status output printed a blank source line, which forced a v1.0.1 diagnosis rewrite with per source checks and a rish fallback. The user then asked to create rish without Shizuku at message:d723efc2-2565-4926-8ea7-ba8569e7f6c0, which required the plain explanation that shell access cannot be fabricated plus a wireless ADB backend. PlayAPK independently needed the same ladder for split installs after message:98352425-0436-498a-9a6a-1614de7885e8, running rish, then adb, then root, then an installer handoff that is reported as a handoff rather than success. Reading /home/hatch/workspace/custom-skills/termux_shell_portability/SKILL.md shows it covers stale copies, unsupported flags, symlinked storage, write verification and on device diagnosis, but has no scoped storage diagnosis, no privilege fallback ladder and no no-fake-success rule, and a skill search for scoped storage and rish returned only this skill and unrelated Android skills. Adding one section to the managed skill closes the gap without a new near duplicate. The 13 failed vyce-free-vps-watch cron runs and the generic tool failures carry only work not finished detail with no skill shaped cause, the 7 learned skills are below the consolidation threshold, and the web verification skill already requires phone width checks, so this is the only proposal.
+  review_after: 2027-01-13T09:23:07.388029+00:00
+  reviewed_at: 2026-12-14T09:23:07.388029+00:00
+  run_id: sirun_41784c831ff141ebb9565d631192025f

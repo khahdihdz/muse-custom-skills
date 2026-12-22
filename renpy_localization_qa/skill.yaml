@@ -1,0 +1,32 @@
+name: renpy_localization_qa
+title: Localize and QA RenPy Games
+description: Localize a RenPy game and verify every text surface, font, layout, runtime wrapper, mod menu value and best choice hint against the real game data, the exact engine version and an old save before delivery.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:a9b282cd-f7c4-43fc-bb7d-194c5251b0b0
+  - ~/MEMORY.md
+  - f77cc1b0-a2c1-4f0a-8856-f31b41ea35a1
+  - 332d8ec3-1eda-4f60-a5f4-1300fcbc67ae
+  - message:0858f55c-8617-42dc-b365-36a16b3de518
+  - message:dcdf8e8f-d430-4dc1-9a2e-51c759ebcccd
+  - message:72314691-2a8f-4eeb-973d-66356c03a34b
+  - message:3d068bfb-d25c-477d-a891-5c9a7a40e4fc
+  - message:0354c485-b785-4aa5-bd9c-f46262c79098
+  - message:839fbd7c-dd95-4ec1-bcfc-2be02c0c432b
+  - message:fd7e0b80-693b-440e-86a7-40decaad368a
+  - message:assistant-msg-01a27e2f-feda-7207-9d87-d8d0c19435ba
+  - message:44990393-a220-40a3-b83e-75659eed7199
+  - message:assistant-msg-01a27e77-495c-7812-b30f-590aaeffdd6e
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, each RenPy localization or mod menu delivery reports exact translated and kept counts per text surface, a per style font and layout check, an old save load, save, load and save again harness, and for best choice hints the marked, unmarked and tied counts grounded in branch or walkthrough data plus a real choice screen exercised on the exact engine version with every added engine API verified in that version and hint failures falling back to the plain caption, so the user finds no tofu, leftovers, overflow or choice screen crash after delivery.
+    window_days: 30
+  needs_review: false
+  rationale: RenPy work recurs for this user across the RenPy Mod Manager, the Ark ReCode Vietnamese localization, the Evermore localization and the RenPy localization webtool recorded in ~/MEMORY.md. In the Evermore window starting at message:a9b282cd-f7c4-43fc-bb7d-194c5251b0b0, the first delivery claimed tag and variable QA over 9042 strings, but five strings in the About and Help screens still carried literal backslash n text instead of real line breaks, and the defect surfaced only after the user asked for a recheck. The same project showed a mod menu risk where maximum values would skip scenes gated on an exact value and where route toggles were near no ops because routes defaulted on. A skill search for RenPy localization, game localization string QA and game mod menus returned only the generic translation skill at /opt/muse/skills/translation/SKILL.md, which covers meaning and formatting but has no literal escape scan, newline parity check, font diacritic check or exact value scene check. The 14 failed vyce-free-vps-watch cron runs in this window, such as f77cc1b0-a2c1-4f0a-8856-f31b41ea35a1 and 332d8ec3-1eda-4f60-a5f4-1300fcbc67ae, carry only generic work not finished detail with no skill shaped cause, and the 5 learned skills are below the consolidation threshold, so this single new skill is the only proposal. Update 2026-12-16, two deliveries in one day showed the skill was too narrow. That New Teacher passed corpus QA yet the user screenshots at message:0858f55c-8617-42dc-b365-36a16b3de518 found leftover dialogue and tofu from a choice style the font override missed, and v3 then crashed on the phone at message:dcdf8e8f-d430-4dc1-9a2e-51c759ebcccd because three wrappers in translate python stored originals in store variables, causing a PicklingError on save and a NameError after load. Rebuild Harem repeated the pattern at message:72314691-2a8f-4eeb-973d-66356c03a34b, message:3d068bfb-d25c-477d-a891-5c9a7a40e4fc and message:0354c485-b785-4aa5-bd9c-f46262c79098 with tofu from base language values stored in saves and hardcoded assignments, leftover Python data text, missing symbol glyphs and overflowing cards, and baked map text still needed a separate pass at message:839fbd7c-dd95-4ec1-bcfc-2be02c0c432b. A skill search again returned only this skill and the Android repack skill nearby, so the fix expands this skill with a per surface inventory, per style font and layout audit, baked asset inventory, old save value migration and closure based wrappers with after load reinstall and a save cycle harness. Update 2026-12-17, best choice hints were requested again at message:fd7e0b80-693b-440e-86a7-40decaad368a and the v5 delivery at message:assistant-msg-01a27e2f-feda-7207-9d87-d8d0c19435ba claimed a verified choice screenshot, yet the phone crashed at the first choice screen at message:44990393-a220-40a3-b83e-75659eed7199 because renpy.get_current_label does not exist in RenPy 8.1.3. The v6 fix at message:assistant-msg-01a27e77-495c-7812-b30f-590aaeffdd6e rekeyed hints by filename, line and caption and wrapped lookup so failure shows the plain caption. Skill search returned only this skill nearby, so the fix adds a best choice hint section covering branch grounded marking with tied choices left unmarked, stable script position keys, exact engine version API verification, defensive fallback and a real choice screen harness.
+  review_after: 2027-01-15T21:49:00+00:00
+  reviewed_at: 2026-12-16T21:49:00+00:00
+  run_id: sirun_50dd962c448b462fb5bc6cc305e2d5b9

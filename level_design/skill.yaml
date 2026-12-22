@@ -1,0 +1,5 @@
+name: level_design
+title: Level Design
+description: Design and block out game levels from measured player metrics, with room-graph gating, soft-lock reachability checks and pacing beats. Use when laying out a level or metroidvania gates, or players get lost or a key sits behind its own door.
+category: Work and knowledge
+include_in_prompt: false

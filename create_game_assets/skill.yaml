@@ -1,0 +1,5 @@
+name: create_game_assets
+title: Create Consistent Game Assets
+description: Plan, generate or source, normalise and validate consistent game art — sprites, pixel art, tilesets, icons, textures — with style guides, technical QA and licence/provenance records for every shipped file.
+category: Work and knowledge
+include_in_prompt: false

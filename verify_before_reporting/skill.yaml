@@ -1,0 +1,5 @@
+name: verify_before_reporting
+title: Verify the Frozen Result Before Reporting Completion
+description: Check a finished result against the last confirmed scope with evidence linked to real files, live endpoints or measurements before claiming it is done.
+category: Work and knowledge
+include_in_prompt: false

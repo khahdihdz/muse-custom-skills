@@ -1,0 +1,23 @@
+name: android_pkcs12_signing
+title: Diagnose Android PKCS12 Signing Failures
+description: Diagnose a failed Android release signing run when the keystore is PKCS12, checking the decoded keystore and the store password before changing the workflow.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-4f1e0215-4384-8d29-2afd-5a6e58cf934c
+  - message:assistant-msg-1a38abcf-53da-ac15-338e-2d896b967c53
+  - message:assistant-msg-ade17baa-19dc-440b-9853-3fd1f248f526
+  - message:assistant-msg-7577653f-16e2-7f9d-27d7-29faaf1b5eed
+  - message:assistant-msg-347db930-cc6a-4cc1-a14e-211861a388ab
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, a signing failure is diagnosed with a keytool check before any workflow change, and no release run is spent on a Base64 padding fix when the keystore already decodes and opens.
+    window_days: 30
+  needs_review: false
+  rationale: The NRSuite-Android release v1.0.0-vi.1 failed with Given final block not properly padded, the first fix assumed missing Base64 padding, and the second run failed identically. A keytool diagnostic then showed the keystore decoded to a complete 4446 byte file and opened with the store password, but as a PKCS12 keystore Java ignores the separate key password, so the key password had to equal the store password. The fix produced the signed 18.13 MB APK with SHA-256 7e226a609c56b3c4fe3477d599e207fefca9febb4dfe1c0ebb6f8d3defed41fe. A skill search found no skill covering Android signing, so a new skill carries the diagnostic order and the PKCS12 rule. Evidence handles message:assistant-msg-4f1e0215-4384-8d29-2afd-5a6e58cf934c, message:assistant-msg-1a38abcf-53da-ac15-338e-2d896b967c53 and message:assistant-msg-ade17baa-19dc-440b-9853-3fd1f248f526.
+  review_after: 2026-12-27T09:23:19.396076+00:00
+  reviewed_at: 2026-11-27T09:23:19.396076+00:00
+  run_id: sirun_78d52aa40a8e411fa01158d32f908b4e

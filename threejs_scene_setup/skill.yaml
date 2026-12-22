@@ -1,0 +1,5 @@
+name: threejs_scene_setup
+title: Set Up and Debug a three.js Scene
+description: Set up and debug a three.js r187 game scene (keeping pinned versions): import maps, scene, camera and renderer, animation loop with clamped delta, resize handling, OrbitControls, pixel-ratio budget and WebGPU choice.
+category: Work and knowledge
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: camera_systems
+title: Camera Systems
+description: Build game camera rigs — 2D follow with deadzone and look-ahead, third-person orbit with collision, first-person look, split-screen — fixing jitter, snapping, wall clipping and cameras showing outside the level.
+category: Work and knowledge
+include_in_prompt: false
